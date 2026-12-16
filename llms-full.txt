@@ -60,4 +60,9 @@ Source: https://kmshack.kr/privacy/
 - Language: ko{% if post.legacy %} · Legacy: written against pre-AndroidX APIs{% endif %}
 
 {{ post.content | strip_html | replace: "&lt;", "<" | replace: "&gt;", ">" | replace: "&quot;", '"' | replace: "&#39;", "'" | replace: "&nbsp;", " " | replace: "&amp;", "&" | strip }}
+{% for faq in post.faqs %}
+### {{ faq.question }}
+
+{{ faq.answer }}
+{% endfor %}
 {% endfor %}

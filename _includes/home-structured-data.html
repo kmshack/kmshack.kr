@@ -1,4 +1,5 @@
 {%- assign p = site.data.profile.person -%}
+{%- assign indie_apps = site.data.profile.projects | where: "type", "indie" -%}
 {%- assign same_as = site.data.profile.links | where: "type", "profile" | map: "url" -%}
 {%- assign knows_about = site.data.profile.skills | map: "items" | join: "," | split: "," -%}
 <script type="application/ld+json">
@@ -16,7 +17,8 @@
       "image": {{ p.image | jsonify }},
       "knowsLanguage": {{ p.languages | jsonify }},
       "knowsAbout": {{ knows_about | jsonify }},
-      "sameAs": {{ same_as | jsonify }}
+      "sameAs": {{ same_as | jsonify }},
+      "subjectOf": {"@id": "https://kmshack.kr/#profilepage"}
     },
     {
       "@type": "WebSite",
@@ -35,6 +37,18 @@
       "isPartOf": { "@id": "https://kmshack.kr/#website" },
       "about": { "@id": "https://kmshack.kr/#person" },
       "mainEntity": { "@id": "https://kmshack.kr/#person" },
+      "mentions": [
+        {% for app in indie_apps %}
+        {
+          "@type": "MobileApplication",
+          "@id": {{ app.url | jsonify }},
+          "name": {{ app.name | jsonify }},
+          "url": {{ app.url | jsonify }},
+          "operatingSystem": {{ app.platform | jsonify }},
+          "creator": {"@id": "https://kmshack.kr/#person"}
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
       "primaryImageOfPage": {{ p.image | jsonify }},
       "inLanguage": "en"
     }

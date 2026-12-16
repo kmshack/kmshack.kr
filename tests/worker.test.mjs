@@ -61,7 +61,8 @@ test("quality resolves exact types, subtype wildcards and */*", () => {
 test("markdown twins map to the page's own path", () => {
   assert.equal(markdownTwin("/"), "/index.md");
   assert.equal(markdownTwin("/about/"), "/about.md");
-  assert.equal(markdownTwin("/blog/motionlayout/"), "/blog/motionlayout.md");
+  assert.equal(markdownTwin("/developers/"), "/developers.md");
+  assert.equal(markdownTwin("/blog/motionlayout/"), null);
   assert.equal(markdownTwin("/about.md"), null, "markdown URLs are already markdown");
   assert.equal(markdownTwin("/api/posts.json"), null, "files with an extension have no twin");
 });
@@ -102,6 +103,7 @@ test("browsers get HTML, plus Vary and a Link to the markdown twin", async () =>
 
 test("a page without a markdown twin falls back to HTML", async () => {
   const response = await get("/blog/motionlayout/", "text/markdown");
+  assert.equal(response.headers.get("Link"), null);
   assert.equal(response.status, 200);
   assert.match(response.headers.get("Content-Type"), /text\/html/);
 });

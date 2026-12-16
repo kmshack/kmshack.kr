@@ -52,7 +52,7 @@ projects:
     summary: "Busan commuters ask one question: how long until the bus? BusanBus answers it in a glance — live arrivals, saved stops, and a home-screen widget you never have to open."
     downloads: "1M+"
     tech: ["Kotlin", "Widgets", "Public transit API"]
-    url: "https://play.google.com/store/search?q=busanbus&c=apps"
+    url: "https://play.google.com/store/apps/details?id=com.soosu.busanbus"
   - id: "onewallet"
     name: "ONEWallet"
     type: "indie"
@@ -62,7 +62,7 @@ projects:
     summary: "Every membership card, coupon and stamp in one wallet. Scan once at the counter instead of digging through a bag — rewards you actually remember to use."
     downloads: "3M+"
     tech: ["Kotlin", "Barcode / ML Kit", "Offline-first"]
-    url: "https://play.google.com/store/search?q=onewallet&c=apps"
+    url: "https://play.google.com/store/apps/details?id=com.kmshack.onewallet"
   - id: "kakaotalk"
     name: "KakaoTalk"
     type: "professional"

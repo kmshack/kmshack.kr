@@ -1,5 +1,6 @@
 ---
 layout: post
+description: 2016년 초기 알파 버전의 ConstraintLayout으로 Android 뷰의 위치와 크기를 제약 조건에 따라 지정하는 방법을 살펴봅니다.
 last_modified_at: 2016-06-16
 title: 빠르고 유연한 ConstraintLayout 살펴보기
 tags: 안드로이드

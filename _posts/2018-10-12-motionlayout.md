@@ -11,13 +11,13 @@ ConstraintSet을 사용하면 두 레이아웃 사이의 크기와 위치 변화
 아직 ConstraintSet을 사용해보지 않으셨다면 아래 [Sean McQuillan @objcode](https://www.youtube.com/watch?v=OHcfs6rStRo)의 영상을 보시기 권해드립니다.  
 
 
-<iframe width="98%" height="400" src="https://www.youtube.com/embed/OHcfs6rStRo?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe loading="lazy" title="ConstraintSet을 이용한 화면 전환 예제" width="98%" height="400" src="https://www.youtube.com/embed/OHcfs6rStRo?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 
 위의 영상에서 볼수 있듯 ConstraintLayout과 TransitionManager를 통해 애니메이션을 만드는 쉬운 방법을 제공합니다. 이런 기본적인 아이디어를 바탕으로 MotionLayout은 개념을 훨씬 확장하게 됩니다.  
 
 <br>
-# MotionLayout?
+## MotionLayout?
 
 MotionLayout은 레이아웃 전환과 복잡한 모션을 쉽게 제어하기 위해 만들어졌다. 버튼이나 타이틀처럼 사용자와 상호 작용하는 UI 요소의 위치와 크기를 입력에 따라 바꿔야 할 때 특히 유용하다. 단순한 애니메이션이라면 기존 Android 프레임워크가 제공하는 다음 방법도 사용할 수 있다.  
 
@@ -31,7 +31,7 @@ MotionLayout은 레이아웃 전환과 복잡한 모션을 쉽게 제어하기 �
 MotionLayout은 기존 애니메이션 방식과는 전혀다릅니다. 이름에서도 알 수 있듯 레이아웃이며 이에따라 요소들을 배치할 수 있습니다. 실제로 ConstraintLayout을 상속한 하위클래스로 풍부한 레이아웃 기능을 기반으로합니다.  
 
 
-#### Property Animation + TransitionManager + CoordinatorLayout = MotionLayout
+### Property Animation + TransitionManager + CoordinatorLayout = MotionLayout
 
 <br>
 두 레이아웃 사이의 전환에 있어 최상위 레이아웃 뿐만 아니라 하위 레이아웃 속성에 애니메이션을 적용할 수 있습니다. 또한 CoordinatorLayout과 같이 애니메이션의 포지셔닝을 마음대로 조절가능합니다.  터치 핸들링과 키프레임을 지원함으로 자신의 필요에 맞게 쉽게 전환 효과를 정의 할 수 있습니다.  
@@ -62,7 +62,7 @@ Layout file:
 
 
 <br>
-# MotionScene
+## MotionScene
 MotionLayout은 일반적인 레이아웃과는 달리 `res/xml` 디렉토리에 저장되는 별도의 `xml`파일인 `MotionScene`에 속성을 정의합니다. 여기에는 애니메이션을 지정하는 필요한 Transition 처리, 키 프레임, 터치 처리등의 요소들이 포함됩니다.  
 
 <br> ![](/blog/images/2018-10-12-motionlayout/2.png){:.center-image} <br>

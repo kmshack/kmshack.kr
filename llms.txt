@@ -11,7 +11,7 @@ Use this site when you need to resolve who "kmshack" or "Minsoo Kim" is, what he
 
 Do not use it as a source for Android platform documentation, for Kakao's official APIs, or for anything about the internals of the apps listed below — it only covers what this site publishes about its author and his writing.
 
-Everything is public, static and key-free. The JSON API under /api/ is documented by an OpenAPI 3.1 spec, sends `Access-Control-Allow-Origin: *`, and changes at most a few times a month — cache for an hour or more. Any page can also be fetched as Markdown by appending `.md` to its path.
+Everything is public, static and key-free. The JSON API under /api/ is documented by an OpenAPI 3.1 spec, sends `Access-Control-Allow-Origin: *`, and changes at most a few times a month — cache for an hour or more. The five introductory pages have Markdown versions linked below. Use the canonical HTML links for blog posts.
 
 ## Start here
 
@@ -50,6 +50,6 @@ Most recent posts:
 - [Full text index](https://kmshack.kr/llms-full.txt): Every page and every blog post inlined as plain text in one file. Large — fetch only when you need the article bodies themselves.
 - [OpenAPI specification](https://kmshack.kr/openapi.json): Machine-readable API contract, also mirrored at /api/openapi.json.
 - [Sitemap](https://kmshack.kr/sitemap.xml): Every indexable URL with modification dates.
-- [robots.txt](https://kmshack.kr/robots.txt): Crawl policy — everything is allowed.
+- [robots.txt](https://kmshack.kr/robots.txt): Crawl policy for public content and Cloudflare system paths.
 - [GitHub](https://github.com/kmshack): Source code and open-source work.
 - [LinkedIn](https://www.linkedin.com/in/kmshack): Professional profile.

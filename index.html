@@ -9,6 +9,7 @@
     <meta name="theme-color" content="#0a0a0b">
     <title>Minsoo Kim — Android Engineer | kmshack.kr</title>
     <meta name="description" content="Minsoo Kim (김민수 · kmshack) — Android engineer. 16 years on KakaoTalk, KakaoPay and the indie apps BusanBus and ONEWallet. Writing at kmshack.kr.">
+    <meta name="robots" content="max-image-preview:large">
     <meta name="author" content="Minsoo Kim">
     <link rel="canonical" href="https://kmshack.kr/">
     <meta property="og:type" content="website">
@@ -140,14 +141,14 @@
                         <p>Busan commuters ask one question: how long until the bus? BusanBus answers it in a glance — live arrivals, saved stops, and a home-screen widget you never have to open.</p>
                         <div class="project-metric"><strong>1M+</strong><span>Downloads</span></div>
                         <div class="tag-list"><span>Kotlin</span><span>Widgets</span><span>Public transit API</span></div>
-                        <a class="text-link" href="https://play.google.com/store/search?q=busanbus&amp;c=apps" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
+                        <a class="text-link" href="{{ site.data.profile.projects | where: 'id', 'busanbus' | map: 'url' | first | escape }}" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
                     </article>
                     <article class="project-card magnetic reveal">
                         <div class="project-top"><h3>ONEWallet</h3><span>Indie · Live</span></div>
                         <p>Every membership card, coupon and stamp in one wallet. Scan once at the counter instead of digging through a bag — rewards you actually remember to use.</p>
                         <div class="project-metric"><strong>3M+</strong><span>Downloads</span></div>
                         <div class="tag-list"><span>Kotlin</span><span>Barcode / ML Kit</span><span>Offline-first</span></div>
-                        <a class="text-link" href="https://play.google.com/store/search?q=onewallet&amp;c=apps" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
+                        <a class="text-link" href="{{ site.data.profile.projects | where: 'id', 'onewallet' | map: 'url' | first | escape }}" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
                     </article>
                 </div>
 

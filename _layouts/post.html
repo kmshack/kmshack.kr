@@ -1,7 +1,7 @@
 ---
 layout: blog
 ---
-<article class="blog-post shell" itemscope itemtype="https://schema.org/BlogPosting" data-post>
+<article class="blog-post shell" data-post>
     <div class="reading-toolbar">
         <a class="back-link" href="/blog/">← 글 목록</a>
         <div class="reading-progress" aria-label="읽기 진행률"><span data-reading-progress></span></div>
@@ -17,8 +17,17 @@ layout: blog
         <div class="post-column">
             <header class="post-header">
                 <div class="post-tags">{% for tag in page.tags %}<a href="/blog/tags/#tag-{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</div>
-                <h1 itemprop="headline">{{ page.title }}</h1>
-                <div class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: '%Y.%m.%d' }}</time><span>·</span><span data-reading-time>읽는 시간 계산 중</span><span>·</span><span itemprop="author">{{ site.author }}</span></div>
+                <h1>{{ page.title | escape }}</h1>
+                {% assign published = page.date | date: '%F' %}
+                {% assign modified = page.last_modified_at | default: page.date | date: '%F' %}
+                <div class="post-meta">
+                    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
+                    <span>·</span><span data-reading-time>읽는 시간 계산 중</span>
+                    <span>·</span><a href="/about/" rel="author">{{ site.author }}</a>
+                    {% if modified != published %}
+                    <span>·</span><time datetime="{{ page.last_modified_at | date_to_xmlschema }}">수정 {{ page.last_modified_at | date: '%Y.%m.%d' }}</time>
+                    {% endif %}
+                </div>
             </header>
             {% if page.legacy %}
             <aside class="legacy-note" aria-label="작성 시점 안내">
@@ -26,7 +35,7 @@ layout: blog
                 <p>예제의 Support Library, Gradle 설정과 API 이름은 현재 AndroidX 및 최신 플랫폼과 다를 수 있습니다. 개념과 작성 당시의 맥락을 중심으로 읽어 주세요.</p>
             </aside>
             {% endif %}
-            <div class="entry" itemprop="articleBody">{{ content }}
+            <div class="entry">{{ content }}
             {% if page.faqs %}
             <section aria-labelledby="post-faq"><h2 id="post-faq">자주 묻는 질문</h2>
             {% for faq in page.faqs %}<h3>{{ faq.question | escape }}</h3><p>{{ faq.answer | escape }}</p>{% endfor %}

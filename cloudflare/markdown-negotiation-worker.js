@@ -94,10 +94,9 @@ function origin(request, url) {
 /** `/` → `/index.md`, `/about/` → `/about.md`; null when the path cannot have a twin. */
 export function markdownTwin(pathname) {
   if (pathname === "/") return "/index.md";
-  if (pathname.endsWith(".md")) return null;
-  if (pathname.endsWith("/")) return `${pathname.slice(0, -1)}.md`;
-  if (/\.[a-z0-9]+$/i.test(pathname)) return null;
-  return `${pathname}.md`;
+  // Only these Jekyll pages have Markdown siblings. Blog posts use their canonical HTML URLs.
+  const match = pathname.match(/^\/(about|contact|privacy|developers)\/?$/);
+  return match ? `/${match[1]}.md` : null;
 }
 
 export function isApiPath(pathname) {

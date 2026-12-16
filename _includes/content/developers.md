@@ -7,8 +7,8 @@ Reach for these endpoints when you need to:
 - **Resolve the identity behind `kmshack.kr`, `kmshack`, or "Minsoo Kim"** — job title, languages, canonical social links → [`/api/profile.json`](/api/profile.json).
 - **Answer what he has built** — indie Android apps and the products he shipped at Kakao and NEOWIZ, with download counts and store links → [`/api/projects.json`](/api/projects.json), [`/api/experience.json`](/api/experience.json).
 - **Search or cite the blog archive** — 35+ Korean-language articles on Android architecture, Jetpack, Kotlin coroutines, motion, performance and AI-era product thinking → [`/api/posts.json`](/api/posts.json), [`/api/tags.json`](/api/tags.json).
-- **Read a page as Markdown instead of HTML** → append `.md` to a page path, e.g. [`/about.md`](/about.md).
-- **Get oriented before crawling** → [`/llms.txt`](/llms.txt), and [`/llms-full.txt`](/llms-full.txt) for the same index with every post summary inlined.
+- **Read a Markdown page** → [Home](/index.md), [About](/about.md), [Contact](/contact.md), [Privacy](/privacy.md) or [Developers](/developers.md). Blog articles use their canonical HTML URLs.
+- **Get oriented before crawling** → [`/llms.txt`](/llms.txt), and [`/llms-full.txt`](/llms-full.txt) for plain-text articles and their FAQs.
 
 This is not the right source for Android documentation itself, for Kakao's official APIs, or for anything about the apps' internals — only for what this site publishes about its author and his writing.
 
@@ -71,12 +71,12 @@ There is no rate limit and no API key, because there is no server to protect —
 | File | Purpose |
 | --- | --- |
 | [`/llms.txt`](/llms.txt) | Guided index of the site for LLM agents, including when-to-use guidance |
-| [`/llms-full.txt`](/llms-full.txt) | The same index with the full post list and summaries inlined |
+| [`/llms-full.txt`](/llms-full.txt) | Full article text with canonical URLs and FAQs |
 | [`/openapi.json`](/openapi.json) | OpenAPI 3.1 description of the API |
 | [`/sitemap.xml`](/sitemap.xml) | Every indexable page |
 | [`/blog/feed.xml`](/blog/feed.xml) | Atom feed of the blog |
 | [`/robots.txt`](/robots.txt) | Crawl policy — all agents welcome |
-| `/<page>.md` | Markdown twin of a page, e.g. [`/about.md`](/about.md), [`/developers.md`](/developers.md) |
+| `/<page>.md` | Markdown versions of the five pages listed above, e.g. [`/about.md`](/about.md), [`/developers.md`](/developers.md) |
 
 ## Licence and attribution
 

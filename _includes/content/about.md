@@ -6,7 +6,7 @@ Sixteen years of building Android apps, split between products used at national 
 
 At [Kakao](https://www.kakaocorp.com/) he has worked on KakaoTalk, KakaoPay and KakaoMusic — UI architecture, motion systems, and the performance work that keeps a decade-old codebase feeling new. Before that, at NEOWIZ, he built BugsMusic in the era when Android had no support libraries and every animation was hand-rolled.
 
-Alongside that he ships his own apps end to end — design, code, store listing and support email. [BusanBus](https://play.google.com/store/search?q=busanbus&c=apps) answers the one question Busan commuters have (how long until the bus?) and [ONEWallet](https://play.google.com/store/search?q=onewallet&c=apps) collapses a bag full of membership cards into one screen. Together they have passed 6.1 million downloads.
+Alongside that he ships his own apps end to end — design, code, store listing and support email. [BusanBus]({{ site.data.profile.projects | where: "id", "busanbus" | map: "url" | first }}) answers the one question Busan commuters have (how long until the bus?) and [ONEWallet]({{ site.data.profile.projects | where: "id", "onewallet" | map: "url" | first }}) collapses a bag full of membership cards into one screen. Together they have passed 6.1 million downloads.
 
 ## What he writes
 
